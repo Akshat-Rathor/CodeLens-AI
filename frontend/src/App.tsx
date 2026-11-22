@@ -2,7 +2,7 @@
 import { useState } from "react";
 import {
   Code2,
-  Github,
+  GitBranch,
   FolderGit2,
   Files,
   Layers,
@@ -142,7 +142,7 @@ function App() {
 
             <div className="connect-box">
               <div className="input-wrapper">
-                <Github size={19} />
+                <GitBranch size={19} />
 
                 <input
                   value={repoUrl}
