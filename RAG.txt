@@ -1,0 +1,175 @@
+📘 Course: Retrieval-Augmented Generation (RAG)
+Chapter 1 – Foundations of RAG
+
+Goal: Understand what RAG is and why it exists.
+
+Topics
+Evolution of NLP → LLMs
+Limitations of LLMs
+What is RAG?
+Why RAG instead of fine-tuning?
+RAG architecture overview
+Components of a RAG system
+Types of RAG applications
+RAG vs Search Engines vs Fine-Tuning
+
+Mini Project
+
+Design the architecture of a simple RAG chatbot.
+Chapter 2 – Text, Tokens, and Embeddings
+
+Goal: Learn how computers understand text.
+
+Topics
+Text preprocessing
+Tokens and tokenization
+Vocabulary
+Word embeddings
+Sentence embeddings
+Embedding models
+Vector representation
+Similarity measures
+Cosine Similarity
+Euclidean Distance
+Dot Product
+Semantic search
+
+Mini Project
+
+Compare the similarity between different sentences using embeddings.
+Chapter 3 – Document Processing & Knowledge Base
+
+Goal: Prepare documents for retrieval.
+
+Topics
+Document ingestion
+Parsing PDFs
+DOCX
+HTML
+Markdown
+OCR basics
+Cleaning text
+Metadata
+Chunking
+Chunk overlap
+Sliding window
+Semantic chunking
+Recursive chunking
+Parent-child chunking
+
+Mini Project
+
+Build a document ingestion pipeline.
+Chapter 4 – Vector Databases & Retrieval
+
+Goal: Learn how information is stored and retrieved efficiently.
+
+Topics
+Vector databases
+FAISS
+ChromaDB
+Pinecone
+Qdrant
+Weaviate
+Milvus
+Indexing
+ANN (Approximate Nearest Neighbors)
+HNSW
+IVF
+Metadata filtering
+Hybrid Search (BM25 + Vector Search)
+Top-K retrieval
+
+Mini Project
+
+Build a semantic search engine using FAISS.
+Chapter 5 – Building the RAG Pipeline
+
+Goal: Connect retrieval with an LLM.
+
+Topics
+Prompt construction
+Context injection
+Prompt templates
+Retrieval pipeline
+Generation pipeline
+Context windows
+Hallucinations
+Grounded generation
+Source citation
+End-to-end RAG workflow
+
+Mini Project
+
+Build a "Chat with PDF" application.
+Chapter 6 – Advanced RAG Techniques
+
+Goal: Improve retrieval quality and answer accuracy.
+
+Topics
+Query rewriting
+Multi-query retrieval
+HyDE
+Reranking
+Cross-Encoder rerankers
+Context compression
+Parent-child retrieval
+Multi-vector retrieval
+Graph RAG
+Agentic RAG
+Long-context RAG
+Multi-hop retrieval
+
+Mini Project
+
+Improve the chatbot using reranking and query expansion.
+Chapter 7 – Production-Grade RAG Systems
+
+Goal: Learn how real companies deploy RAG.
+
+Topics
+Scaling
+Caching
+Streaming responses
+Logging
+Monitoring
+Security
+Authentication
+Cost optimization
+Latency optimization
+Evaluation metrics
+Deployment
+CI/CD
+API integration
+
+Mini Project
+
+Deploy a production-ready RAG API.
+Chapter 8 – Enterprise RAG & AI Applications
+
+Goal: Build real-world AI systems using everything you've learned.
+
+Topics
+Enterprise knowledge assistants
+Customer support bots
+AI tutors
+Medical RAG
+Legal RAG
+Financial RAG
+Multimodal RAG (text + images + PDFs)
+Database RAG
+SQL RAG
+Real-time RAG
+Future of RAG
+Final Capstone Project
+
+Build an enterprise AI-powered Virtual University, including:
+
+Student assistant
+Faculty assistant
+Course recommendation engine
+AI tutor
+Research assistant
+University policy chatbot
+Multi-agent academic support system
+Complete RAG architecture with authentication, document management, and scalable deployment
